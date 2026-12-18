@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.png binary
+reports/**/*.json -text
+reports/**/*.txt -text
+reports/**/*.csv -text
+reports/** whitespace=cr-at-eol

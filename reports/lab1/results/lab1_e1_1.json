@@ -1,0 +1,176 @@
+{
+  "master": "local[1]",
+  "partitions": 8,
+  "rows": 2000000,
+  "warmup": 2,
+  "times_ms": [
+    924.427,
+    957.514,
+    846.715,
+    861.728,
+    812.078
+  ],
+  "median_ms": 861.728,
+  "result": [
+    {
+      "bucket": 0,
+      "n": 62500,
+      "mx": "fffff6ee97fbe6ba8c293a31f7f179adf6e28926cba27b0f6d43a27bd4c2e11c"
+    },
+    {
+      "bucket": 1,
+      "n": 62500,
+      "mx": "fffcc3fe528fa3aed540ce379272b093d0e04515f4e4ab3df5aba8c7bbcbf247"
+    },
+    {
+      "bucket": 2,
+      "n": 62500,
+      "mx": "ffff9dd27d0e115a5d8974580580d65431cdada67d1ef4a0539028dc0ff091ad"
+    },
+    {
+      "bucket": 3,
+      "n": 62500,
+      "mx": "fffc2f3df4fb8ec3931a5e4b2776568baef5b9b39d23e8d3f4bbb2965cff784b"
+    },
+    {
+      "bucket": 4,
+      "n": 62500,
+      "mx": "fffffae201058aeb3025a3aba3bd8451ba84c8ca6bb48457fc90554aa272ece6"
+    },
+    {
+      "bucket": 5,
+      "n": 62500,
+      "mx": "fffe13d60255ef0d52dcde46ef62496349fd17744fe02519a41ef32973f8df3a"
+    },
+    {
+      "bucket": 6,
+      "n": 62500,
+      "mx": "fffff7f18e3f2477c5c981222df6260c01b0e9324cfc8758f3c1cb9e9a920d79"
+    },
+    {
+      "bucket": 7,
+      "n": 62500,
+      "mx": "fffecf8882063008082deb37ac1bdd30882923dfd04f317f068aa128e785562a"
+    },
+    {
+      "bucket": 8,
+      "n": 62500,
+      "mx": "fffeb93234f825aae5e7797bf9d2a66f2de74f6fe2108df3c1a9f1ae54eac662"
+    },
+    {
+      "bucket": 9,
+      "n": 62500,
+      "mx": "fffeee2253bb0f00a34b4dcdb8025166c50bf58f9d316a8de6527ed3870417e7"
+    },
+    {
+      "bucket": 10,
+      "n": 62500,
+      "mx": "fffe14470b351aea7e6794c58eaba2733b7ec194d50f17640cd945393e7ad7e4"
+    },
+    {
+      "bucket": 11,
+      "n": 62500,
+      "mx": "ffff6ad409699b88d0bc8ae2af108b09bd17a9bbae02797f517d2d9bcf21b582"
+    },
+    {
+      "bucket": 12,
+      "n": 62500,
+      "mx": "ffff10add2ed1453abc99ecbcfcd538ee952fa77a3d9b7f6030822757712d5f3"
+    },
+    {
+      "bucket": 13,
+      "n": 62500,
+      "mx": "fffe5e75b098dc89bc76f517122f32db510b1308773eedcb9a2e8190a8fafb8e"
+    },
+    {
+      "bucket": 14,
+      "n": 62500,
+      "mx": "ffffc7a636e58b3c81ca8d4c7869ab1b109c84d29d8f33dbb27361cc77e15526"
+    },
+    {
+      "bucket": 15,
+      "n": 62500,
+      "mx": "ffffdfda50db1ba6b4b26cc5dba4dd041c08133f6971e39b0d3ba3bf087082d5"
+    },
+    {
+      "bucket": 16,
+      "n": 62500,
+      "mx": "fffe5b48866ac484bbdb58f5f2968155eb56aec92abaf7d5b3892deb58301aee"
+    },
+    {
+      "bucket": 17,
+      "n": 62500,
+      "mx": "ffff22a79d00b179fe20dec179f8f43f3c84749d144ea83b963a2c3090d542b8"
+    },
+    {
+      "bucket": 18,
+      "n": 62500,
+      "mx": "ffffb76cbb77e26d3f05fdc2c2942fc8c7e668c8ec8f80dc0bed3fcc9a644060"
+    },
+    {
+      "bucket": 19,
+      "n": 62500,
+      "mx": "ffff1b599f950d0385850f2fa76ac27aedc5c76643bfc1354414d1ace63f3a19"
+    },
+    {
+      "bucket": 20,
+      "n": 62500,
+      "mx": "ffff925a44dfc908915841bdafe81d3ee3b5238610e4901d0d806e4740881084"
+    },
+    {
+      "bucket": 21,
+      "n": 62500,
+      "mx": "ffffee3ec1cf88e999e5f806f32ba2c8f7b1a576f13dbb620bf939bd285483e6"
+    },
+    {
+      "bucket": 22,
+      "n": 62500,
+      "mx": "ffff811ca7c417762dc9a643ddbbca7d7d0821f4d1a132cbc8e646de54a3d554"
+    },
+    {
+      "bucket": 23,
+      "n": 62500,
+      "mx": "ffffcd242e4397894e580a9f2054c035e7066a86ccafa0d66e6d687ea09c8206"
+    },
+    {
+      "bucket": 24,
+      "n": 62500,
+      "mx": "fffe22bcf8682f6b27354f0be8a1cc01f6f3c6b38a8b0a0633b5100449b18dde"
+    },
+    {
+      "bucket": 25,
+      "n": 62500,
+      "mx": "ffff87a80b9a2c12462161bf1b5d20697471d29ff90d204f305bf68ea7905a4c"
+    },
+    {
+      "bucket": 26,
+      "n": 62500,
+      "mx": "ffffa35ce9384a38dcea82256aef3edfdf29f241412264d6b796cfdad9ad5d5e"
+    },
+    {
+      "bucket": 27,
+      "n": 62500,
+      "mx": "ffffd05f83a78a75316e54f7a154f3f03589c38c64f0ab41eef42791f5686302"
+    },
+    {
+      "bucket": 28,
+      "n": 62500,
+      "mx": "fffec8ff5d67fbbf02777cc94f67a4964f58a7d5cc7d297b239a6aa9f723d9fb"
+    },
+    {
+      "bucket": 29,
+      "n": 62500,
+      "mx": "ffffafac5c155cdc3fbc6a79a6aaad51d92f433db29ef1808ecfb032eeba9a71"
+    },
+    {
+      "bucket": 30,
+      "n": 62500,
+      "mx": "ffff8ed56f65caf0019f90d65b7f158b862efcab5c4517a76c01c73acf92d99b"
+    },
+    {
+      "bucket": 31,
+      "n": 62500,
+      "mx": "fffe690da9d915e2b37af6122b6f1a7d6bca019853e1f5a296ad3ec17d85ceec"
+    }
+  ]
+}

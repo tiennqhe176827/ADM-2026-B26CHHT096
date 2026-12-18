@@ -7,3 +7,9 @@ lake/
 models/
 stream/
 checkpoints/
+Lab1.pdf
+data/raw/hour.csv
+ADM_*_Lab01.zip
+artifacts/
+spark-warehouse/
+hs_err_pid*
